@@ -1,6 +1,6 @@
 # Hi, I'm Rebira 👋
 
-🎓 2nd Year CS Student at Addis Ababa University  
+🎓 3rd Year CS Student at Addis Ababa University  
 📍 Addis Ababa, Ethiopia  
 🌱 Currently learning Python, Java & Web Development  
 💼 Open to freelance work & internships  
